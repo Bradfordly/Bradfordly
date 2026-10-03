@@ -1,14 +1,13 @@
 # Hi there! I'm Bradfordly.
 
-![](https://komarev.com/ghpvc/?username=Bradfordly&color=blue)
-
 Just another web dude making his way around the internet.
 
-### What I'm currently working on:
+## What I'm currently working on:
 * Cloud-based, cost-conscious game server management tools
-* Foundry VTT mods & macros
+* Foundry & Codex VTT mods & macros
+* Hytale mods
 
-### My toolbox:
+## My toolbox:
 <p>
   <img alt="go" src="https://img.shields.io/badge/-Golang-00ADD8?style=plastic&logo=go&logoColor=white" />
   <img alt="rust" src="https://img.shields.io/badge/-Rust-FF4E00?style=plastic&logo=rust&logoColor=white" />
@@ -22,3 +21,10 @@ Just another web dude making his way around the internet.
   <img alt="postgresql" src="https://img.shields.io/badge/-PostgreSQL-4169E1?style=plastic&logo=postgresql&logoColor=white" />
   <img alt="githubactions" src="https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=plastic&logo=githubactions&logoColor=white" />
 </p>
+
+
+## AI Disclaimer
+
+I experiment with AI-powered development tools as part of being a professional software engineer. This disclaimer promises:
+* Any repository that contains AI generated code will be tagged as such
+* I only use AI for generating code, never for artistic assets like images, graphics, video, audio, or writing
