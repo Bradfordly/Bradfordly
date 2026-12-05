@@ -4,6 +4,7 @@ Just another web dude making his way around the internet.
 
 ## What I'm currently working on:
 * Cloud-based, cost-conscious game server management tools
+* World of Warcraft: Forever add-ons
 * Foundry & Codex VTT mods & macros
 * Hytale mods
 
